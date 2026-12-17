@@ -1,0 +1,7 @@
+Ferrari 458 Italia by vicent091036
+Original: https://sketchfab.com/3d-models/ferrari-458-italia-57bf6cc56931426e87494f554df1dab6
+License: Creative Commons Attribution 4.0 International — https://creativecommons.org/licenses/by/4.0/
+Redistributed from the Three.js example asset: https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/ferrari.glb
+License record: https://github.com/mrdoob/three.js/issues/23089
+The distributed GLB is unchanged. Bayline repositions and scales the model and replaces its paint material at runtime.
+This is not the original private Bayline model, and Ferrari does not endorse the site.
